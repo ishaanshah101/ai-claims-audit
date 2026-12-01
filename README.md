@@ -4,13 +4,16 @@ An audit of what public companies actually say about their own artificial intell
 their annual reports, and whether anyone outside the company could verify it.
 
 **Paper:** [`paper/ai-claims-audit.pdf`](paper/ai-claims-audit.pdf) ·
-**Preregistration:** [`docs/PREREGISTRATION.md`](docs/PREREGISTRATION.md)
+**Preregistration:** [`docs/PREREGISTRATION.md`](docs/PREREGISTRATION.md) ·
+**Follow-up study (2015 to 2026):** [ai-disclosure-trend-audit](https://github.com/ishaanshah101/ai-disclosure-trend-audit)
 
 ---
 
 ## The result
 
-Across 59 ordinary 10-K filings from calendar 2025, 598 sentences mention AI.
+A stratified sample of 60 ordinary 10-K filings from calendar 2025 was drawn. Fifty-nine of
+them contain at least one AI sentence (the sixtieth yielded none after extraction), and
+across those 59 filings, 598 sentences mention AI.
 
 | | count | share |
 |---|---:|---:|
@@ -35,6 +38,15 @@ falsity has almost nothing to act on.
 ![What AI language in a 10-K is about](figures/fig1_composition.png)
 
 ![Every filter an AI claim has to pass](figures/fig2_funnel.png)
+
+## Related study
+
+This is the pilot. Its follow-up,
+[ai-disclosure-trend-audit](https://github.com/ishaanshah101/ai-disclosure-trend-audit),
+applies the same five-class rubric, sentence splitter and extraction rules to a sample of
+315 filings across 2015 to 2026 to measure how AI language in 10-Ks has changed over time,
+and adds an own-use flag and a cross-filer boilerplate detector. Read this repository for
+the 2025 verifiability result and the follow-up for the trend.
 
 ## How it was done
 
